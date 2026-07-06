@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaye Sone | Boutique Officielle</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Ra-hidjab-store</a>
+            <img src="image/OIP (35).jpg" alt="" width="50" height="50">
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#accueil">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#boutique">Boutique</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galerie">Galerie</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#temoignages">Avis</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-outline-warning ms-lg-3" href="#"
+                            data-bs-toggle="modal" data-bs-target="#cartModal">
+                            <i class="fas fa-shopping-cart"></i> Panier (<span id="cart-count">0</span>)
+                        </a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="accueil" class="hero-section d-flex align-items-center"
+        style="min-height: 100vh; background: linear-gradient(135deg, rgba(26, 26, 26, 0.8), rgba(10, 10, 10, 0.9)), url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1920') no-repeat center center/cover; position: relative; overflow: hidden;">
+        <div class="container text-center text-white">
+            <div class="hero-content">
+
+                <h1 class="display-1 fw-bold reveal mb-4">Ra-hidjab🛍️🧕</h1>
+
+                <h2 class="display-6 fw-light mb-4 text-warning">Élégance & Tradition</h2>
+                <p class="lead mb-5 fs-4">Votre Destination Exclusive pour la Mode Africaine et les Parfums d'Exception
+                </p>
+
+                <div class="hero-features mb-5">
+                    <div class="row g-3 justify-content-center">
+                        <div class="col-md-3 col-6">
+                            <div class="feature-item">
+                                <i class="fas fa-shipping-fast fa-2x mb-2 text-warning"></i>
+                                <h6>Livraison Express</h6>
+                                <small>24h partout au Sénégal</small>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6">
+                            <div class="feature-item">
+                                <i class="fas fa-shield-alt fa-2x mb-2 text-warning"></i>
+                                <h6>Paiement Sécurisé</h6>
+                                <small>Wave, Orange, Visa</small>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6">
+                            <div class="feature-item">
+                                <i class="fas fa-gem fa-2x mb-2 text-warning"></i>
+                                <h6>Qualité Premium</h6>
+                                <small>Produits authentiques</small>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6">
+                            <div class="feature-item">
+                                <i class="fas fa-headset fa-2x mb-2 text-warning"></i>
+                                <h6>Support 24/7</h6>
+                                <small>WhatsApp disponible</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-stats mb-5">
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-auto">
+                            <div class="stat-item">
+                                <h3 class="fw-bold text-warning counter" data-target="500">0</h3>
+                                <p class="mb-0">+ Produits</p>
+                            </div>
+                        </div>
+                        <div class="col-auto">
+                            <div class="stat-item">
+                                <h3 class="fw-bold text-warning counter" data-target="2000">0</h3>
+                                <p class="mb-0">+ Clients Satisfaits</p>
+                            </div>
+                        </div>
+                        <div class="col-auto">
+                            <div class="stat-item">
+                                <h3 class="fw-bold text-warning counter" data-target="98">0</h3>
+                                <p class="mb-0">% Avis Positifs</p>
+                            </div>
+                        </div>
+                        <div class="col-auto">
+                            <div class="stat-item">
+                                <h3 class="fw-bold text-warning counter" data-target="5">0</h3>
+                                <p class="mb-0">⭐ Note Moyenne</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-buttons mb-5">
+                    <a href="#boutique" class="btn btn-gold btn-lg me-3 px-5 py-3">
+                        <i class="fas fa-shopping-bag me-2"></i>Découvrir la Collection
+                    </a>
+                    <a href="https://wa.me/221770000000?text=Bonjour%20!%20Je%20souhaite%20avoir%20plus%20d'informations%20sur%20vos%20produits"
+                        target="_blank" class="btn btn-outline-light btn-lg px-5 py-3">
+                        <i class="fab fa-whatsapp me-2"></i>Contacter via WhatsApp
+                    </a>
+                </div>
+
+
+            </div>
+        </div>
+
+        <!-- Éléments décoratifs flottants -->
+        <div class="floating-elements">
+            <div class="float-element float-1">
+                <i class="fas fa-gem"></i>
+            </div>
+            <div class="float-element float-2">
+                <i class="fas fa-crown"></i>
+            </div>
+            <div class="float-element float-3">
+                <i class="fas fa-star"></i>
+            </div>
+            <div class="float-element float-4">
+                <i class="fas fa-heart"></i>
+            </div>
+        </div>
+
+        <!-- Indicateur de scroll -->
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <p class="small mb-0">Scroll pour explorer</p>
+        </div>
+    </header>
+
+    <section id="boutique" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">Notre Boutique</h2>
+
+            <ul class="nav nav-pills justify-content-center mb-5" id="pills-tab">
+                <li class="nav-item"><button class="nav-link active" data-bs-toggle="pill"
+                        data-bs-target="#homme">Homme</button></li>
+                <li class="nav-item"><button class="nav-link" data-bs-toggle="pill"
+                        data-bs-target="#femme">Femme</button></li>
+                <li class="nav-item"><button class="nav-link" data-bs-toggle="pill"
+                        data-bs-target="#hidjab">Hidjab</button></li>                        
+            </ul>
+
+            <div class="tab-content">
+                <div class="tab-pane fade show active" id="homme">
+                    <div class="row g-4">
+                        <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/OIP (1).jpg" class="card-img-top" alt="Ensemble Traditionnel">
+                                <div class="card-body text-center">
+                                    <h5>Ensemble Traditionnel Deluxe</h5>
+                                    <p class="text-gold fw-bold">15.000 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★★</span>
+                                        <small class="text-muted">(45 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/WhatsApp Image 2026-04-01 at 15.01.3950.jpeg" class="card-img-top"
+                                    alt="Boubou Moderne">
+                                <div class="card-body text-center">
+                                    <h5>Boubou Moderne Premium</h5>
+                                    <p class="text-gold fw-bold">25.000 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★★</span>
+                                        <small class="text-muted">(28 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/WhatsApp Image 2026-04-11 at 21.57.27.jpeg" class="card-img-top"
+                                    alt="Chemise Traditionnelle">
+                                <div class="card-body text-center">
+                                    <h5>Chemise Soie Tradition</h5>
+                                    <p class="text-gold fw-bold">20.000 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★☆</span>
+                                        <small class="text-muted">(19 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/WhatsApp Image 2026-04-11 at 21.57.26 (5).jpeg" class="card-img-top"
+                                    alt="Pantalon Classique">
+                                <div class="card-body text-center">
+                                    <h5>Pantalon Luxe</h5>
+                                    <p class="text-gold fw-bold">9.000 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★★</span>
+                                        <small class="text-muted">(33 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/WhatsApp Image 2026-04-11 at 21.57.26 (6).jpeg" class="card-img-top"
+                                    alt="Veste Traditionnelle">
+                                <div class="card-body text-center">
+                                    <h5>Veste Traditionnelle</h5>
+                                    <p class="text-gold fw-bold">25.000 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★★</span>
+                                        <small class="text-muted">(51 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/WhatsApp Image 2026-04-11 at 21.57.26 (3).jpeg" class="card-img-top"
+                                    alt="Complet Cérémonie">
+                                <div class="card-body text-center">
+                                    <h5>Complet Cérémonie</h5>
+                                    <p class="text-gold fw-bold">50.000 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★★</span>
+                                        <small class="text-muted">(67 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/WhatsApp Image 2026-04-11 at 21.57.26 (2).jpeg" class="card-img-top"
+                                    alt="Accessoire Homme">
+                                <div class="card-body text-center">
+                                    <h5>Accessoire Complet</h5>
+                                    <p class="text-gold fw-bold">15.000 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★☆</span>
+                                        <small class="text-muted">(22 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/WhatsApp Image 2026-04-11 at 21.57.27 (2).jpeg" class="card-img-top"
+                                    alt="Chaussures Traditionnelles">
+                                <div class="card-body text-center">
+                                    <h5>Chaussures Traditionnelles</h5>
+                                    <p class="text-gold fw-bold">12.000 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★★</span>
+                                        <small class="text-muted">(41 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="femme">
+                    <div class="row g-4">
+                        <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/OIP (5).jpg" class="card-img-top" alt="Robe de Soirée">
+                                <div class="card-body text-center">
+                                    <h5>Robe de Soirée</h5>
+                                    <p class="text-gold fw-bold">50.000 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★★</span>
+                                        <small class="text-muted">(42 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/OIP (3).jpg" class="card-img-top" alt="Robe Africaine">
+                                <div class="card-body text-center">
+                                    <h5>Robe Africaine</h5>
+                                    <p class="text-gold fw-bold">20.000 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★★</span>
+                                        <small class="text-muted">(28 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/WhatsApp Image 2026-04-01 at 15.01.002.jpeg" class="card-img-top"
+                                    alt="Top Élégant">
+                                <div class="card-body text-center">
+                                    <h5>Top Élégant</h5>
+                                    <p class="text-gold fw-bold">8.500 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★☆</span>
+                                        <small class="text-muted">(19 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/WhatsApp Image 2026-04-01 at 15.01.0311.jpeg" class="card-img-top"
+                                    alt="Jupe Traditionnelle">
+                                <div class="card-body text-center">
+                                    <h5>Jupe Traditionnelle</h5>
+                                    <p class="text-gold fw-bold">8.000 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★★</span>
+                                        <small class="text-muted">(35 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/WhatsApp Image 2026-04-01 at 15.01.04 12.jpeg" class="card-img-top"
+                                    alt="Jupe Traditionnelle">
+                                <div class="card-body text-center">
+                                    <h5>uniforme </h5>
+                                    <p class="text-gold fw-bold">8.000 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★★</span>
+                                        <small class="text-muted">(35 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/WhatsApp Image 2026-04-01 at 15.01.005.jpeg" class="card-img-top"
+                                    alt="Jupe Traditionnelle">
+                                <div class="card-body text-center">
+                                    <h5>robe Traditionnelle</h5>
+                                    <p class="text-gold fw-bold">5.000 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★★</span>
+                                        <small class="text-muted">(35 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/WhatsApp Image 2026-04-01 at 15.01.3844.jpeg" class="card-img-top"
+                                    alt="Jupe Traditionnelle">
+                                <div class="card-body text-center">
+                                    <h5>Pantalon</h5>
+                                    <p class="text-gold fw-bold">6.500 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★★</span>
+                                        <small class="text-muted">(35 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/WhatsApp Image 2026-04-01 at 15.01.3745.jpeg" class="card-img-top"
+                                    alt="Jupe Traditionnelle">
+                                <div class="card-body text-center">
+                                    <h5>vetement de class</h5>
+                                    <p class="text-gold fw-bold">9.800 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★★</span>
+                                        <small class="text-muted">(35 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="hidjab">
+                    <div class="row g-4">
+                        <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/mpk.jpg.jpeg" class="card-img-top" alt="Hidjab Soie de Médine">
+                                <div class="card-body text-center">
+                                    <h5>Hidjab Soie de Médine</h5>
+                                    <p class="text-gold fw-bold">2.500 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★★</span>
+                                        <small class="text-muted">(67 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/phk.jpg.jpeg" class="card-img-top" alt="Hidjab Coton Bio">
+                                <div class="card-body text-center">
+                                    <h5>Hidjab Coton Bio</h5>
+                                    <p class="text-gold fw-bold">2.500 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★☆</span>
+                                        <small class="text-muted">(23 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/image1.jpg.jpeg" class="card-img-top" alt="Hidjab Moderne">
+                                <div class="card-body text-center">
+                                    <h5>Hidjab Moderne</h5>
+                                    <p class="text-gold fw-bold">3.500 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★★</span>
+                                        <small class="text-muted">(45 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/WhatsApp Image 2026-03-12 at 11.06.21.jpeg" class="card-img-top"
+                                    alt="Hidjab Luxe">
+                                <div class="card-body text-center">
+                                    <h5>Hidjab pashima</h5>
+                                    <p class="text-gold fw-bold">3.000 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★★</span>
+                                        <small class="text-muted">(38 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+
+
+
+
+
+
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/php.jpg.jpeg" class="card-img-top" alt="Hidjab Luxe">
+                                <div class="card-body text-center">
+                                    <h5>Hidjab abiba</h5>
+                                    <p class="text-gold fw-bold">1.500 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★★</span>
+                                        <small class="text-muted">(38 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/mm.jpg.jpeg" class="card-img-top" alt="Hidjab Luxe">
+                                <div class="card-body text-center">
+                                    <h5>Hidjab jersey</h5>
+                                    <p class="text-gold fw-bold">3.000 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★★</span>
+                                        <small class="text-muted">(38 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+
+                        </div>
+                         <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/vol2.jpg.jpeg" class="card-img-top" alt="Hidjab Luxe">
+                                <div class="card-body text-center">
+                                    <h5>elegance</h5>
+                                    <p class="text-gold fw-bold">2.000 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★★</span>
+                                        <small class="text-muted">(38 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card product-card">
+                                <img src="image/voile.jpg.jpeg" class="card-img-top" alt="Hidjab Luxe">
+                                <div class="card-body text-center">
+                                    <h5>Hidjab Luxe</h5>
+                                    <p class="text-gold fw-bold">2.500 FCFA</p>
+                                    <div class="rating mb-2">
+                                        <span class="text-warning">★★★★★</span>
+                                        <small class="text-muted">(38 avis)</small>
+                                    </div>
+                                    <button class="btn btn-dark add-to-cart w-100">Ajouter au panier</button>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <section id="galerie" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="mb-3">Notre Galerie</h2>
+                <p class="lead text-muted">Découvrez nos créations et moments partagés</p>
+            </div>
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="image/WhatsApp Image 2026-04-11 at 21.57.26 (6).jpeg"
+                            class="img-fluid rounded gallery-img" alt="Mode Traditionnelle">
+                        <div class="gallery-overlay">
+                            <h6>Collection Homme</h6>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="image/parfum.jpg.jpeg"
+                            class="img-fluid rounded gallery-img" alt="Parfums Luxe">
+                        <div class="gallery-overlay">
+                            <h6>Parfums d'Exception</h6>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="image/WhatsApp Image 2026-04-01 at 15.00.591.jpeg"
+                            class="img-fluid rounded gallery-img" alt="Mode Féminine">
+                        <div class="gallery-overlay">
+                            <h6>Collection Femme</h6>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="image/image1.jpg.jpeg"
+                            class="img-fluid rounded gallery-img" alt="Hidjabs Élégants">
+                        <div class="gallery-overlay">
+                            <h6>Hidjabs Moderne</h6>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="image/WhatsApp Image 2026-04-11 at 21.57.26 (4).jpeg"
+                            class="img-fluid rounded gallery-img" alt="Collections Spéciales">
+                        <div class="gallery-overlay">
+                            <h6>Éditions Limitées</h6>
+                        </div>
+                    </div>
+                </div>
+               
+               
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="image/WhatsApp Image 2026-04-01 at 15.06.08.jpeg"
+                            class="img-fluid rounded gallery-img" alt="Collections Spéciales">
+                        <div class="gallery-overlay">
+                            <h6>chaussure homme</h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="temoignages" class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="mb-3">Ce Que Disent Nos Clients</h2>
+                <p class="lead text-muted">Plus de 2000 clients satisfaits nous font confiance</p>
+                <div class="d-flex justify-content-center gap-3 mb-4">
+                    <span class="badge bg-warning text-dark fs-6">4.8/5 ⭐</span>
+                    <span class="badge bg-success fs-6">98% Positifs</span>
+                    <span class="badge bg-info fs-6">+2000 Avis</span>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="testimonial-card h-100">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="image/WhatsApp Image 2026-04-01 at 15.01.411.jpeg"
+                                    class="rounded-circle me-3" alt="Client" width="50" height="50">
+                                <div>
+                                    <h6 class="mb-0">Marie Diop</h6>
+                                    <small class="text-warning">★★★★★</small>
+                                </div>
+                            </div>
+                            <p class="mb-2">"Qualité incroyable ! Les tissus sont magnifiques et les finitions sont
+                                parfaites. Je recommande vivement !"</p>
+                            <small class="text-muted">Acheté: Robe Africaine + 2 Hidjabs</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card h-100">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=100"
+                                    class="rounded-circle me-3" alt="Client" width="50" height="50">
+                                <div>
+                                    <h6 class="mb-0">Ibrahim Ba</h6>
+                                    <small class="text-warning">★★★★★</small>
+                                </div>
+                            </div>
+                            <p class="mb-2">"Les parfums sont envoûtants et durent toute la journée. L'Oud Royal est
+                                exceptionnel !"</p>
+                            <small class="text-muted">Acheté: Oud Royal + Musc Blanc</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card h-100">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=100"
+                                    class="rounded-circle me-3" alt="Client" width="50" height="50">
+                                <div>
+                                    <h6 class="mb-0">Aïssatou Fall</h6>
+                                    <small class="text-warning">★★★★★</small>
+                                </div>
+                            </div>
+                            <p class="mb-2">"Le service client est très réactif sur WhatsApp. Livraison rapide et
+                                emballage soigné."</p>
+                            <small class="text-muted">Acheté: Ensemble Complet Femme</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card h-100">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=100"
+                                    class="rounded-circle me-3" alt="Client" width="50" height="50">
+                                <div>
+                                    <h6 class="mb-0">Moussa Sow</h6>
+                                    <small class="text-warning">★★★★☆</small>
+                                </div>
+                            </div>
+                            <p class="mb-2">"Très bon rapport qualité-prix. Les boubous sont magnifiques et bien
+                                coupés."</p>
+                            <small class="text-muted">Acheté: 2 Boubous + Chemise</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card h-100">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?q=80&w=100"
+                                    class="rounded-circle me-3" alt="Client" width="50" height="50">
+                                <div>
+                                    <h6 class="mb-0">Fatou Ndiaye</h6>
+                                    <small class="text-warning">★★★★★</small>
+                                </div>
+                            </div>
+                            <p class="mb-2">"Les hidjabs en soie sont magnifiques ! Légers et élégants, je les adore !"
+                            </p>
+                            <small class="text-muted">Acheté: 4 Hidjabs Soie</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card h-100">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?q=80&w=100"
+                                    class="rounded-circle me-3" alt="Client" width="50" height="50">
+                                <div>
+                                    <h6 class="mb-0">Cheikh Talla</h6>
+                                    <small class="text-warning">★★★★★</small>
+                                </div>
+                            </div>
+                            <p class="mb-2">"Excellente boutique ! Paiement sécurisé et livraison express. Je reviendrai
+                                !"</p>
+                            <small class="text-muted">Acheté: Multiple Commandes</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-4 border-top">
+        <div class="container text-center">
+            <p class="text-muted mb-3">Partenaires de paiement sécurisés</p>
+            <div class="d-flex justify-content-center align-items-center gap-4">
+                <span class="fw-bold fs-4 text-primary">Wave</span>
+                <span class="fw-bold fs-4 text-warning">Orange Money</span>
+                <i class="fab fa-cc-visa fa-2x text-muted"></i>
+                <i class="fab fa-cc-mastercard fa-2x text-muted"></i>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-dark text-white py-4 text-center">
+        <div class="container">
+            <p>&copy; 2026 RA-HIDJABISTE. Tous droits réservés.</p>
+            <div class="social-links">
+                <a href="#" class="text-white mx-2"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-white mx-2"><i class="fab fa-facebook"></i></a>
+                <a href="https://wa.me/22185561345" target="_blank" class="text-success mx-2"><i
+                        class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Panier -->
+    <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg bg-dark">
+            <div class="modal-content">
+                <div class="modal-header bg-dark text-white">
+                    <h5 class="modal-title" id="cartModalLabel">
+                        <i class="fas fa-shopping-cart me-2"></i>Votre Panier
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="cart-items" class="mb-3">
+                        <!-- Les items du panier seront insérés ici -->
+                    </div>
+                    <div id="cart-empty" class="text-center py-5">
+                        <i class="fas fa-shopping-cart fa-3x text-muted mb-3"></i>
+                        <p class="text-muted">Votre panier est vide</p>
+                    </div>
+                    <div id="cart-summary" class="border-top pt-3" style="display: none;">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <h6>Sous-total:</h6>
+                                <h5 id="cart-subtotal" class="text-gold">2000 FCFA</h5>
+                            </div>
+                            <div class="col-md-6 text-md-end">
+                                <h6>Livraison:</h6>
+                                <h5 id="cart-shipping" class="text-primary">Payant</h5>
+                            </div>
+                        </div>
+                        <hr>
+                        <div class="row">
+                            <div class="col-12">
+                                <h4>Total: <span id="cart-total" class="text-gold fw-bold">2000 FCFA</span></h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer bg-black">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Continuer vos
+                        achats</button>
+                    <button type="button" class="btn btn-warning" id="checkout-btn" style="display: none;">
+                        <i class="fas fa-credit-card me-2"></i>Passer la commande
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Checkout -->
+    <div class="modal fade" id="checkoutModal" tabindex="-1" aria-labelledby="checkoutModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-warning text-dark">
+                    <h5 class="modal-title" id="checkoutModalLabel">
+                        <i class="fas fa-credit-card me-2"></i>Finaliser la Commande
+                    </h5>
+                    <button type="button" class="btn-close btn-close-dark" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="checkout-form ">
+                        <div class="mb-3">
+                            <label class="form-label">Nom complet</label>
+                            <input type="text" class="form-control" id="fullName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" >Téléphone</label>
+                            <input type="tel" class="form-control" id="phone" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Adresse de livraison</label>
+                            <textarea class="form-control" id="address" rows="3" required></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Méthode de paiement</label>
+                            <select class="form-control" id="payment-method" required>
+                                <option value="">Choisir...</option>
+                                <option value="wave">Wave</option>
+                                <option value="orange">Orange Money</option>
+                                <option value="visa">Visa/Mastercard</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Notes (optionnel)</label>
+                            <textarea class="form-control" id="notes" rows="2"></textarea>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Annuler</button>
+                    <button type="button" class="btn btn-success" id="confirm-order">
+                        <i class="fas fa-check me-2"></i>Confirmer la commande
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/221785561345?text=Bonjour%20!%20Je%20suis%20intéressé(e)%20par%20vos%20produits.%20Pouvez-vous%20me%20donner%20plus%20d'informations%20?"
+        target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp" style="line-height: 60px;"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
